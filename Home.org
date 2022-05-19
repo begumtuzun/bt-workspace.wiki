@@ -1,0 +1,7 @@
+** Chosen algorithm: All paths from a given source to a destination
+
+*Explanation*: This algorithm finds all paths from the source node to the destination node by checking every single connection with nodes. More in detail, it starts with checking all edges from the source node to all its neighbors. In the next step, “the neighbor node” will be the new “source node” and the algorithm checks its neighbors. This loop continues until the algorithm reaches the destination node. In the end, it prints the list of the paths from the first source node to the destination node.
+
+*Implementation*: Project has a graph in the function of “simulate” which has a variable of inputs that comes from prepareInput, which type of a list. This list keeps connections among all nodes as a single matrix in it. When we implement the print algorithm, we used this list. We divided this list according to the given n, which is node count, and therefore, we transformed this list into a 2 dimensions matrix. Furthermore, we transformed the last list as parameters of the findpaths function. In the end, we sent the last list to the findpath function and we obtain all paths which are from the source to the destination.
+
+*Result*: As a result, we found all paths by selecting a certain nodecount value, and then we made the destination node equal to the nodecount value. Finally, we printed all paths with a loop from source node value to destination node value by increasing 1 the source node value.
